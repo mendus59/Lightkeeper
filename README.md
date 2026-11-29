@@ -1,7 +1,7 @@
 # Lightkeeper
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 A map and catalogue of more than 900 US lighthouses with sourced histories, keepers' records and places you can stay the night.
@@ -20,7 +20,7 @@ A map and catalogue of more than 900 US lighthouses with sourced histories, keep
 
 A catalogue of US lighthouses: a map, a short sourced history of each one, where its keepers' logs and journals are held, links to public sites about it, and booking details for lighthouses and keeper's quarters that offer overnight stays.
 
-**Live site:** https://mendus59.github.io/Lightkeeper/
+**Live site:** https://patmendus.com/Lightkeeper/
 
 ## Data rules
 
