@@ -1,0 +1,705 @@
+id	uslhs_slug	match	distance_km	flags	values (ours: established~firstLit~heightFt~deactivated | uslhs: est~tower~ht~focal~discontinued~active)
+cape-hatteras	cape-hatteras	e	0.9	lit,ht	~1871~210~~|~1798~1870~189~191~~Yes
+portland-head	portland-head	e	0.1		
+point-reyes	point-reyes	e	0.2	ht	~1870~35~~|~1870~1870~23~294~1975~No
+split-rock	split-rock	e	23.0	geo	~1910~54~~|~1910~1910~54~168~~No
+ponce-inlet	ponce-de-leon-mosquito-inlet	e	0.1	ht	~1887~175~~|~1835~1887~152~159~1970-1982~Yes
+pigeon-point	pigeon-point	e	0.2	ht	~1872~115~~|~1872~1872~100~148~~Yes
+heceta-head	heceta-head	e	0.3	ht	~1894~56~~|~1894~1894~50~204~~Yes
+saugerties	saugerties	e	0.1	ht	~1869~46~~|~1836~1869~32~40.5~1954-1990~Yes
+big-bay-point	big-bay-point	e	0.2		
+rose-island	rose-island	e	0.6		
+east-brother	east-brother-island	e	0.2	ht	~1874~48~~|~1874~1874~37.5~61~~Yes
+cape-decision-light	cape-decision	e	0.2		
+cape-hinchinbrook-light	cape-hinchinbrook	e	0.7		
+cape-sarichef-light	cape-sarichef	e	0.4	est,disc	1979~1904~23~1950~|~1904~1950~~~1979~No
+cape-spencer-light	cape-spencer	e	0.6		
+cape-st-elias-light	cape-st-elias	e	131.3	geo	~1916~~~|~1916~1916~55~85~~Yes
+eldred-rock-light	eldred-rock	e	0.7		
+fairway-island-light	fairway-island	e	0.6	disc	~~~1917~|~1904~1904~6~37~1911~No
+guard-island-light	guard-island	e	0.1	est	1904~1924~~~|~1903~1924~23~30~~Yes
+lincoln-rock-light	lincoln-rock	e	0.2	lit	1903~1968~~1968~|~1903~1903~41.25~57.75~1968~No
+mary-island-light	mary-island	e	0.1		
+point-retreat-light	point-retreat	e	0.6	lit	1904~1923~~~|~1904~1924~25~63~~Yes
+point-sherman-light	point-sherman	e	0.7	lit,disc	~1981~~1917~|~1904~1904~6~38~1932~No
+scotch-cap-light	scotch-cap	e	0.2		
+scotch-cap-light-ak	scotch-cap	e	0.2	est	1940~~~1946~|~1903~1950~~~N/A~No
+scotch-cap-light-q112136941	scotch-cap	e	0.2		
+scotch-cap-light-q2590327	scotch-cap	e	0.2	est	1971~~26~~|~1903~1950~~~N/A~No
+sentinel-island-light	sentinel-island	e	0.2		
+tree-point-light	tree-point	e	0.4	est	1905~1935~~~|~1903~1935~66~86~1969~No
+battery-gladden-light	battery-gladden	e	0.6		
+choctaw-point-light	choctaw-point	e	3.3	disc,geo	~1831~~1862~|~1831~1831~43~45~1860s~No
+mobile-point-range-lights	mobile-point-range-rear	p	0.1		
+sand-island-light	sand-island-al	p	0.2		
+alcatraz-island-light	alcatraz-island	e	0.2		
+anacapa-island-light	anacapa-island	e	0.7	ht	1912~1932~46~~|~1912~1932~40~277~~Yes
+ano-nuevo-light-station	ano-nuevo-island	p	0.8	lit	1872~1914~~1948~|~1872~1890~~~1948~No
+ballast-point-light	ballast-point	e	0.3	lit	1890~1891~33~1960~|~1890~1890~30~34~~No
+battery-point-light	battery-point-crescent-city	e	0.1	ht	1856~1856~46~1965~|~1856~1856~35~77~1965-1982~Yes
+cape-mendocino-light	cape-mendocino	e	0.4	disc	1868~~43~2013~|~1868~1868~43~422~1951~No
+carquinez-strait-light	carquinez-strait	e	13.5	lit,geo	1910~1963~~1951~|~1908~1910~56~0~1951~No
+farallon-island-light	farallon-island	e	0.2	ht	1855~~39~~|~1855~1855~29~358~~Yes
+lime-point-light	lime-point-fog-signal	p	0.2	lit	1883~1961~~~|~1883~1900~19.5~19.5~~Yes
+los-angeles-harbor-light	los-angeles-harbor-san-pedro-breakwater	e	0.4		
+mare-island-light	mare-island	e	0.5		
+mile-rocks-light	mile-rocks	e	0.2	lit	1906~1966~~~|~1906~1906~~78.25~~No
+piedras-blancas-light-station	piedras-blancas	e	0.2	ht	1875~~69~~|~1875~1875~90~168~~Yes
+point-arena-light	point-arena	e	0.2		
+point-arguello-light	point-arguello	e	0.3	lit	1901~1967~~~|~1901~1901~27.75~91~~No
+point-blunt-light	point-blunt	e	0.2		
+point-bonita-lighthouse	point-bonita	e	0.2	ht	1855~1877~33~~|~1855~1877~21~124~~Yes
+point-cabrillo-light	point-cabrillo	e	0.8		
+point-conception-light	point-conception	e	0.2	est,ht	1856~1882~52~~|~1855~1882~39~133~~Yes
+point-fermin-light	point-fermin	e	0.2	ht	1874~~30~1942~|~1874~1874~50~154~1942~No
+point-hueneme-light	point-hueneme	e	0.2		
+point-montara-light	point-montara	e	0.3		
+point-pinos-lighthouse	point-pinos	e	0.2	ht	1855~~43~~|~1855~1855~35~89~~Yes
+point-san-luis-light	san-luis-obispo	e	0.2	lit,ht	1890~1974~39~1975~|~1890~1890~30~130~1975~No
+point-sur-lighthouse	point-sur	e	0.3	ht	1889~~49~~|~1889~1889~38.5~270~~Yes
+point-vicente-light	point-vicente	e	0.6		
+punta-gorda-light	punta-gorda	e	27.1	geo	1912~~26~1951~|~1911~1912~27~75~1951~No
+roe-island-light	roe-island	e	0.2		
+santa-barbara-light	santa-barbara	e	0.0	lit,ht,disc	1856~1935~24~1925~|~1856~1856~34~178~1926~No
+santa-cruz-lighthouse	santa-cruz	e	0.0	ht	~~39~~|~1869~1869~35~67~~No
+southampton-shoal-light	southampton-shoal	e	0.2	lit,ht	1905~1960~33~1960~|~1905~1905~~52.5~1960~No
+st-george-reef-light	st-george-reef	e	0.1	est,lit	1892~2012~89~1975~|~1891~1891~90~146~1975-2002~Yes
+table-bluff-light	table-bluff	e	0.2	ht	1892~~36~1961~|~1892~1892~30~176~1961~No
+trinidad-head-light	trinidad-head	e	0.2	est	1866~1871~~~|~1871~1871~18~196~~Yes
+yerba-buena-light	yerba-buena-island-goat-island	p	0.2		
+black-rock-harbor-light	black-rock-harbor	e	0.4	est	1823~~41~1932~|~1809~1817~33~40~1932~No
+bridgeport-harbor-light	bridgeport-harbor	e	0.5	est	1953~~52~~|~1851~1851~34 feet~53 feet above water~1954~No
+five-mile-point-light	five-mile-point	e	0.7	est,lit,ht	1847~1847~80~1877~|~1805~1845~70 feet~93 feet above water~1877~No
+great-captain-island-light	great-captain-island	e	0.1	ht	1868~~51~1970~|~1829~1868~46 feet~73 feet above water~1970~No
+greens-ledge-light	greens-ledge	e	0.0	ht	1902~~52~~|~1902~1902~58 feet~62 feet above water~~Yes
+lynde-point-light	lynde-point	e	0.0		
+morgan-point-light	morgan-point	e	0.8	ht	1868~~52~1919~|~1831~1868~44 feet~60 feet above water~1919~No
+new-london-harbor-light	new-london-harbor	e	0.0	est	1760~1801~89~~|~1789~1801~85 feet~89 feet above water~~Yes
+new-london-ledge-light	new-london-ledge	e	0.2		
+peck-ledge-light	peck-ledge	e	0.0		
+penfield-reef-light	penfield-reef	e	0.0		
+saybrook-breakwater-light	saybrook-breakwater	e	0.1		
+sheffield-island-light	sheffield-island	e	0.7		
+southwest-ledge-light	southwest-ledge	e	1.1	ht	1877~~46~~|~1877~1877~32 feet~54 feet above water~~Yes
+stamford-harbor-ledge-light	stamford-harbor	p	0.0		
+stonington-harbor-light	stonington-harbor	e	0.6		
+stratford-point-light	stratford-point	e	0.0		
+stratford-shoal-light	stratford-shoal-middle-ground	e	0.0	ht	1837~1877~36~~|~1837~1877~40 feet~60 feet above water~~Yes
+tongue-point-light	tongue-point	e	0.9		
+bellevue-range-rear-light	bellevue-range-rear	e		lit,disc	1909~2000~~2000~|~1909~1909~93 feet~105 above water~2001~No
+cape-henlopen-beacon	cape-henlopen-beacon	e	0.5		
+cape-henlopen-light	cape-henlopen	e	0.5	est,lit,ht	1767~1769~69~1924~|~1764~1764~82 feet~164 feet above water~1924~No
+cherry-island-range-rear-light	cherry-island-range-rear	e	0.6	lit,ht,disc	1880~1970~36~1970~|~1880~1880~40 feet~120 feet above water~1971~No
+christiana-light	christiana	e	0.3		
+delaware-breakwater-east-end-light	delaware-breakwater-east-end	e	0.6		
+delaware-breakwater-range-rear-light	delaware-breakwater-range-rear-green-hill	e	0.3		
+fenwick-island-light	fenwick-island	e	0.0		
+fourteen-foot-bank-light	fourteen-foot-bank	e	0.0	est,lit,ht	1886~1888~39~~|~1887~1887~59 feet~59 feet above water~~Yes
+harbor-of-refuge-light	harbor-refuge-south-breakwater	p	0.1	est,lit,ht	1908~1926~75~~|~1901~1901~57 feet~61 feet from water~~Yes
+liston-range-front-light	liston-range-front	e	5.2	lit,geo	1906~1953~~~|~1906~1877~36 feet~36 feet above water~~Yes
+liston-range-rear-light	liston-range-rear	e	0.4	lit,ht	1877~1906~121~~|~~1904~171 feet~176 feet above water~~No
+mahon-river-light	mahon-river	e	1.4	est,lit,disc	1903~1955~~1955~|~1831~1875~57 feet~57 feet from water~1949~No
+marcus-hook-range-front-light	marcus-hook-range-front	e	3.6	geo	~~~~|~1920~1920~42 feet~42 feet from water~~Yes
+marcus-hook-range-rear-light	marcus-hook-range-rear	e	0.6	est	1915~1920~105~~|~1920~1920~105 Feet~278 feet from water~~No
+mispillion-light	mispillion-new	e	0.8	ht	1873~1873~65~1929~|~1873~1873~45 feet~48 feet from water~~No
+reedy-island-range-rear-light	reedy-island-range-rear	e	10.7	lit,ht,geo	~1910~112~~|~1904~1904~102~134~~Yes
+alligator-reef-light	alligator-reef	e	5.6	geo	~1873~~~|~1873~1873~136~135.5~~Yes
+amelia-island-light	amelia-island	e	0.1	est,ht	1838~~64~~|~1839~1839~58~107~~Yes
+amelia-island-north-range-light	amelia-island-north-range-rear	p	0.3	est	1858~1872~~1899~|~1872~1872~40~53~1899~No
+american-shoal-light	american-shoal	e	0.1		
+boca-grande-lighthouse	boca-grande	e	0.5		
+cape-canaveral-light	cape-canaveral	e	0.0	est,ht	1859~1868~151~~|~1848~1868~134~137~~Yes
+cape-florida-light	cape-florida	e	7.3	lit,geo	1825~1847~~1878~|~1825~1846~70~75~1878-1978~Yes
+cape-san-blas-light	cape-san-blas	e	16.5	est,geo	1848~1885~~1996~|~1849~1885~90~98~1996~No
+cape-st-george-light	cape-st-george	e	19.7	geo	1833~~71~1994~|~1833~1852~68~72~1994~No
+carysfort-reef-light	carysfort-reef	e	0.0		
+charlotte-harbor-light	charlotte-harbor	e			
+crooked-river-light	crooked-river-rear	p	0.1	ht	1895~~100~1995~|~1895~1895~96.5~115~1995~Yes
+dames-point-light	dames-point	e	0.2	lit	~1857~~1893~|~1872~1872 lighthouse~35~35~1893~No
+dog-island-light	dog-island	e	0.0	lit,disc	~1839~50~1843~|~1838~1852~44~48~1873~No
+dog-island-light-fl	dog-island	e	0.0	lit,ht,disc	~1843~40~1851~|~1838~1852~44~48~1873~No
+dog-island-light-q110227930	dog-island	e	0.0	lit,ht,disc	~1851~40~1872~|~1838~1852~44~48~1873~No
+dry-tortugas-light	dry-tortugas-loggerhead-key	e	1.9	ht	1858~~157~~|~1826~1858~145.5~150.67~~Yes
+egmont-key-light	egmont-key	e	0.1		
+fowey-rocks-light	fowey-rocks	e	0.1		
+garden-key-light	tortugas-harbor-fort-jefferson	e	0.5	ht,disc	~1826~82~1924~|~1826~1876~25~67~1921~No
+hillsboro-inlet-light	hillsboro-inlet	e	0.1		
+jupiter-inlet-light	jupiter-inlet	e	0.2	ht	1860~1860~105~~|~1860~1860~94~146~~Yes
+key-west-lighthouse	key-west	e	0.4	lit,disc	~1849~~1969~|~1825~1847~80~90.5~1915~No
+molasses-reef-light	molasses-reef	e	0.9		
+northwest-passage-light	northwest-passage	e	0.6	lit,disc	~1855~~1971~|~1838~1838 (light vessel), 1879~~47~1921~No
+pacific-reef-light	pacific-reef	e			
+pensacola-light	pensacola	e	0.0	est	1858~~150~~|~1825~1859~151~190.75~~Yes
+rebecca-shoal-light	rebecca-shoal	e	0.6		
+sand-key-light	sand-key	e	1.2	disc	1827~1853~~2015~|~1827~1853~109~109~1989-1998~No
+sanibel-island-light	sanibel-island	e	0.1		
+sombrero-key-light	sombrero-key-dry-bank	e	0.2		
+st-augustine-light	st-augustine	e	0.1		
+st-johns-light	st-johns	e	38.3	geo	~1954~64~~|~1954~1954~67~83~~Yes
+st-johns-river-light	st-johns-river	e	39.9	lit,ht,geo	~1858~82~1929~|~1830~1859~74~77~1929~No
+st-joseph-point-light	st-joseph-point-range-rear-beacon-hill	p	0.3		
+st-marks-light	st-marks	e	0.6		
+volusia-bar-light	volusia-bar	e	0.6		
+cockspur-island-light	cockspur-island	e	0.6	est,ht	1837~~46~1909~|~1849~1857~20~22~1909~No
+little-cumberland-island-light	little-cumberland-island	e	0.7		
+sapelo-island-light	sapelo-island-range-rear	p	0.4	ht,disc	1820~~66~1905~|~1820~1820~97~100~1899-1998~Yes
+sapelo-island-range-front-light	sapelo-island-range-front	e	0.3	disc	~1877~25~1898~|~1877~1877~20~25~1899~No
+st-simons-island-light	st-simons-island-range-rear	e	0.2	est	1810~1872~105~~|~1811~1872~100~104~~Yes
+tybee-island-range-front-light	tybee-island-range-front	e	6.7	lit,geo	~1878~~~|~1822~1822~28~28~~No
+barbers-point-light	barbers-point-hi	p	0.4	ht	1888~1933~72~~|~1888~1933~36 feet~50 feet above water~~Yes
+cape-kumukahi-light	cape-kumukahi	e	0.5		
+diamond-head-light	diamond-head	e	0.4	est,lit	1898~1917~56~~|~1899~1918~55~146~~Yes
+kauhola-point-light	kauhola-point	e	0.8	ht	~1933~86~2009~|~~~34~65~~No
+lahaina-lighthouse	lahaina-harbor	p	0.3		
+makapuu-point-light	makapuu-point	e	0.8		
+moloka-i-light	molokai-kalaupapa	e	0.6		
+chicago-harbor-light	chicago-harbor	e	0.8		
+grosse-point-light	grosse-point	e	0.1		
+waukegan-harbor-light	waukegan-harbor-pierhead	p	0.6	est,lit	1889~1905~34~~|~1899~1899~~37~N/A~No
+indiana-harbor-east-breakwater-light	indiana-harbor-east-breakwater	e	0.7		
+michigan-city-east-light	michigan-city-east-pierhead	p	1.2		
+chandeleur-island-light	chandeleur-island	e	0.6		
+east-rigolets-light	east-rigolets	e			
+frank-s-island-light	franks-island	e	0.5	disc	1823~~~1855~|~1820~1823~~~1856~No
+new-canal-light	new-canal	e	0.0	est	1838~~33~~|~1839~1839~35~35~2001~No
+pass-manchac-light	pass-manchac	e	0.0	est,lit,ht	1837~1857~40~1987~|~1839~1839~30~31~1987~No
+point-au-fer-reef-light	point-au-fer-reef	e	0.6	lit	1916~1975~~~|~1916~1916~54~0~~No
+sabine-pass-light	sabine-pass	e	0.7		
+ship-shoal-light	ship-shoal	e	185.2	geo	~1859~~1965~|~1859~1859~105~105~1965~No
+south-pass-range-lights	south-pass-range-rear	e	0.0	est,ht	1832~~115~~|~1831~1881~105~108~~Yes
+southwest-reef-light	southwest-reef	e	0.8	est	1848~1858~~1916~|~1859~1858~54.25~54.25~1916~No
+trinity-shoal-light	trinity-shoal-never-built	e			
+west-rigolets-light	west-rigolets	e	0.5	est	1854~~~1945~|~1855~1855~29~29~1945~No
+annisquam-harbor-light	annisquam-harbor	e	0.0	lit	1801~1898~41~~|~1801~1897~41~45~~Yes
+bakers-island-light	bakers-island	e	284.3	est,geo	1791~1821~59~~|~1798~1821~59~111~~Yes
+billingsgate-island-light	billingsgate-island	e	0.2	disc	1822~1858~~1915~|~1822~1858~~~1922~No
+bird-island-light	bird-island	e	0.1		
+bishop-and-clerks-light	bishop-and-clerks	e	0.1	lit,ht	1858~1998~30~1928~|~1858~~65~~1928~No
+borden-flats-light	borden-flats	e	0.1	est	1875~1881~49~~|~1881~1881~47~50~~Yes
+boston-light	boston	e	222.3	geo	1716~1783~89~1776~|~1716~1783~89~102~~Yes
+brant-point-light	brant-point	e	0.1		
+butler-flats-light	butler-flats	e	0.1		
+buzzards-bay-entrance-light	buzzards-bay-entrance-light	e	0.1		
+cape-ann-light	cape-ann-thacher-island	e	0.0		
+cape-poge-light	cape-poge	e	0.1		
+chatham-light	chatham	e	0.0		
+clarks-point-light	clarks-point	e	1.0		
+cleveland-east-ledge-light	cleveland-ledge	e	0.1		
+cuttyhunk-light	cuttyhunk	e	0.6	lit	1823~1947~59~2005~|~1823~1860~~~~No
+deer-island-light	deer-island	e	0.0	lit	1890~2015~33~~|~1890~1890~~~0~No
+derby-wharf-light	derby-wharf	e	0.0	lit,ht	1871~1983~13~1977~|~1871~1871~~25~~No
+duxbury-pier-light	duxbury-pier	e	0.1		
+east-chop-light	east-chop	e	0.1	lit,ht	1869~1878~46~~|~1869~1877~40~79~~Yes
+eastern-point-light	eastern-point	e	0.0	est	1833~1890~36~~|~1832~1890~36~57~~Yes
+edgartown-harbor-light	edgartown-harbor	e	0.1		
+egg-rock-light	egg-rock-ma	p	0.0	lit	1856~1898~~1922~|~1856~~~~~No
+fort-pickering-light	fort-pickering	e	0.0	lit	1871~1983~~1969~|~1871~1871~28~32~1969-1983~Yes
+gay-head-light	gay-head	e	0.0		
+great-point-light	great-point	e	0.7	est,lit	1769~1986~69~1984~|~1784~1784~60~71~~Yes
+highland-light	highland	e	0.1		
+hospital-point-range-front-light	hospital-point-range-front	p	0.1		
+hospital-point-range-rear-light	hospital-point-range-rear	e			
+ipswich-range-rear-light	ipswich-range-rear	e	0.2		
+long-island-head-light	long-island-head	e	4.4	geo	1819~~52~1982~|~1819~1900~52~120~1982-1985~Yes
+long-point-light	long-point	e	1.8		
+lovells-island-range-lights	lovells-island-range	e	0.2		
+marblehead-light	marblehead-ma	p	0.1	lit	~1895~105~~|~1835~1896~105~130~~Yes
+mayo-beach-light	mayo-beach	e	0.7	est	1837~~30~1922~|~1839~1880~~~1922~No
+minot-s-ledge-light	minots-ledge	e	0.1	ht	1850~1860~89~~|~1850~1860~85~114~~Yes
+monomoy-point-light	monomoy-point	e	0.0		
+nauset-light	nauset	e	0.5		
+newburyport-harbor-light	plum-island-ma	e	1.8		
+nobska-light	nobska-point	p	0.2	est	1828~1876~39~~|~1829~1876~40~87~~Yes
+palmer-island-light	palmer-island	e	0.1	lit	1849~1999~23~1962~|~1849~1849~24~34~1962-19??~Yes
+plymouth-light	plymouth	e	0.1		
+point-gammon-light	point-gammon	e		disc	~~~1858~|~1816~1816~~~1855~No
+race-point-light	race-point	e	174.5	geo	1816~1876~44~~|~1816~1876~41~45~~Yes
+sandy-neck-light	sandy-neck	e	0.5	ht	~~52~1931~|~1827~1857~40~47~1931~No
+sankaty-head-light	sankaty-head	e	0.1		
+spectacle-island-range-lights	spectacle-island-range	e	0.1		
+stage-harbor-light	stage-harbor	e	0.4		
+straitsmouth-island-light	straitsmouth-island	e	0.1		
+tarpaulin-cove-light	tarpaulin-cove	e	0.1	est	1818~1891~28~~|~1759~1891~28~78~~Yes
+ten-pound-island-light	ten-pound-island	e	0.1		
+the-graves-light	graves	e	0.1	est	1903~1905~112~~|~1905~1905~98~113~~Yes
+three-sisters-of-nauset	nauset-beach-beacons	p	1.4		
+west-chop-light	west-chop	e	0.4	ht	1891~~46~~|~1818~1891~52~84~~Yes
+west-dennis-light	bass-river	p	0.1		
+wing-s-neck-light	wings-neck	e	0.9		
+wood-end-light	wood-end	e	0.1		
+baltimore-harbor-light	baltimore	p	0.1		
+blakistone-island-light	blakistone-island	e	0.6		
+bloody-point-bar-light	bloody-point-bar	e	0.1		
+choptank-river-light	choptank-river	e	0.8	lit,disc	~1864~~1964~|~1870~1870 (lightship), 1871~40~40~1918~No
+clay-island-light	clay-island	e	1.0	est,lit	1892~1892~~~|~1832~1832~30~36 Feet above sea~1892~No
+cobb-point-bar-light	cobb-point-bar	e	0.6	lit	1889~1940~~1940~|~1889~1889~~~1940~No
+concord-point-light	concord-point-havre-de-grace	e	0.6		
+cove-point-light	cove-point	e	1.1	ht	1828~1828~52~~|~1828~1828~39~46~~Yes
+craighill-channel-lower-range-front-light	craighill-channel-lower-range-front	e	0.5		
+craighill-channel-lower-range-rear-light	craighill-channel-lower-range-rear	e			
+drum-point-light	drum-point	e	0.0		
+fishing-battery-light	fishing-battery-island	p	0.7	disc	~1853~~1925~|~1853~1853~32~36~1921~No
+fog-point-light	fog-point	e	3.3	geo	~1827~~1875~|~1827~1827~24~30~1875~No
+fort-carroll-light	fort-carroll	e	1.2	disc	~1854~~1931~|~1854~1898~70~75 feet above sea~1950s~No
+fort-washington-light	fort-washington	e	0.6	est,lit,ht	1882~1901~28~~|~1857~1857~12~17 feet above sea~~Yes
+great-shoals-light	great-shoals	e	0.8	lit,disc	1884~1966~~1966~|~1884~1884~37 feet~37 feet above water~1965~No
+greenbury-point-light	greenbury-point	e	0.5		
+hawkins-point-light	hawkins-point-brewerton-channel	e	1.0	lit	1868~1964~~~|~1868~1868~28 Feet~28 feet above water~1924~No
+holland-island-bar-light	holland-island-bar	e	0.4	lit	1889~1960~~1960~|~1889~1889~42~42 feet above water~1960~No
+hooper-island-light	hooper-island	e	0.0	est,ht	1901~1902~34~~|~1902~1902~63~63 feet above water~~Yes
+hooper-strait-light	hooper-strait	e	0.6		
+janes-island-light	janes-island	e	0.6		
+lazaretto-point-light	lazaretto-point	e	0.5	ht	~1831~31~1926~|~1831~1831~~35 feet from water~1926~No
+leading-point-light	leading-point	e	1.1	lit	1868~1924~~1924~|~1868~1868~40 feet~70 feet from water~1924~No
+love-point-light	love-point	e	0.5		
+lower-cedar-point-light	lower-cedar-point	e	0.7		
+maryland-point-light	maryland-point	e	0.5		
+mathias-point-light	mathias-point-shoal	p	0.4	disc	~~~1961~|~1876~1876~45 Feet~45 Feet~1963~No
+north-point-range-lights	north-point-range	e	1.4	disc	~1822~~1873~|~1822~1822~~~1886~No
+piney-point-light	piney-point	e	0.4		
+point-lookout-light	point-lookout	e	0.3		
+point-no-point-light	point-no-point-md	p	0.0	ht	1905~1905~39~~|~1905~1905~52~52 feet above water~~Yes
+pooles-island-light	pooles-island	e	0.4		
+ragged-point-light	ragged-point	e	0.5	lit	1910~1962~~1962~|~1910~1910~~~~No
+sandy-point-shoal-light	sandy-point-shoal	e	0.7	ht	1883~1883~36~~|~1858~1883~51 feet~51 feet from water~~Yes
+seven-foot-knoll-light	seven-foot-knoll	e	22.5	lit,ht,geo	1855~1987~52~1987~|~1855~1855~43~43 feet from water~1987~No
+sharkfin-shoal-light	sharkfin-shoal	e	0.2	lit	1892~1964~~1964~|~1892~1892~44 feet~44 feet from water~1964~No
+sharps-island-light	sharps-island	e	0.1		
+solomons-lump-light	solomons-lump	e	0.9	ht	1875~1895~38~~|~1875~1895~47~47 feet from water~~Yes
+somers-cove-light	somers-cove	e	0.5	disc	1867~1867~~1932~|~1867~1867~35 feet~35 feet from water~1930S~No
+thomas-point-shoal-light	thomas-point-shoal	e	0.1		
+turkey-point-light	turkey-point	e	0.3	ht	1833~~38~2000~|~1832~1833~30~65 feet above water~2000-2002~Yes
+upper-cedar-point-light	upper-cedar-point	e	0.2		
+avery-rock-light	avery-rock	e	0.4	lit	1875~1947~~1947~|~1875~1875~54~~~No
+baker-island-light	baker-island	e	0.5		
+bass-harbor-head-light	bass-harbor-head	e	0.1		
+bear-island-light	bear-island	e	38.1	geo	1839~1889~31~1981~|~1839~1889~31~100~1981-1989~Yes
+blue-hill-bay-light	blue-hill-bay	e	48.4	lit,geo	1857~1935~21~~|~1857~1857~22~26~1933~No
+boon-island-light	boon-island	e	0.0		
+browns-head-light	browns-head	e	0.0		
+burnt-coat-harbor-light	burnt-coat-harbor	e	0.1		
+burnt-island-light	burnt-island	e	0.1		
+cape-elizabeth-light	cape-elizabeth	e	0.1		
+cape-elizabeth-light-western-tower	cape-elizabeth-west-tower	m			
+cape-neddick-light	cape-neddick	e	0.1		
+crabtree-ledge-light	crabtree-ledge	e	0.2		
+curtis-island-light	curtis-island	e	0.1		
+deer-island-thorofare-light	deer-island-thorofare	e	0.1		
+dice-head-light	dice-head	e	0.3		
+doubling-point-light	doubling-point	e	0.1		
+doubling-point-range-lights	doubling-point-range-kennebec-river	e	1.0		
+eagle-island-light	eagle-island	e	0.2	lit	1838~1858~30~~|~1838~1838~30~106~~Yes
+egg-rock-light-me	egg-rock-me	p	0.1		
+fort-point-light	fort-point-me	p	0.1	est	1836~1857~31~~|~1837~1857~31~88~~Yes
+franklin-island-light	franklin-island	e	0.1		
+goat-island-light	goat-island	e	0.1		
+goose-rocks-light	goose-rocks	e	0.1		
+great-duck-island-light	great-duck-island	e	0.3		
+grindel-point-light	grindle-point	e	982.6	geo	1850~~39~1934~|~1850~1874~39~39~1934-1987~Yes
+halfway-rock-light	halfway-rock	e	0.1		
+hendricks-head-light	hendricks-head	e	0.1	lit	1829~1975~39~1933~|~1829~1875~39~43~1933-1951~Yes
+heron-neck-light	heron-neck	e	0.0		
+indian-island-light	indian-island	e	0.2	lit	1850~1875~31~1934~|~1850~1874~~~1934~No
+isle-au-haut-light	isle-au-haut	e	0.0		
+libby-island-light	libby-island	e	0.1	lit	1822~1848~43~~|~1822~1822~42~91~~Yes
+little-river-light	little-river	e	0.1	est	1846~~39~1975~|~1847~1876~41~56~1975-2001~Yes
+lubec-channel-light	lubec-channel	e	0.1		
+marshall-point-light	marshall-point	e	0.1	lit	1832~1858~30~~|~1832~1857~30~31~~Yes
+matinicus-rock-light	matinicus-rock-twin-towers	e	0.0	lit	1827~1846~48~~|~1827~1857~48~90~~Yes
+monhegan-island-light	monhegan-island	e	0.1		
+moose-peak-light-shalens-new-home	moose-peak	p	0.1		
+mount-desert-light	mount-desert-rock	p	0.9		
+narraguagus-light	narraguagus	e	0.8		
+nash-island-light	nash-island	e		lit	1838~1873~30~1982~|~1838~1874~29~57~1982~No
+owls-head-light	owls-head	e	0.1		
+pemaquid-point-light	pemaquid-point	e	0.1	lit	1827~1857~38~~|~1827~1835~38~79~~Yes
+perkins-island-light	perkins-island	e	0.0		
+petit-manan-light	petit-manan	e	0.1		
+pond-island-light	pond-island	e	0.0		
+portland-breakwater-light	portland-breakwater	e		ht	1855~~25~1942~|~1855~1875~13~13~1942-2002~No
+prospect-harbor-point-light	prospect-harbor-point	e	0.0		
+pumpkin-island-light	pumpkin-island	e		lit,ht	1854~1855~22~1933~|~1854~1854~28~43~1933~No
+ram-island-ledge-light	ram-island-ledge	e	0.1		
+ram-island-light	ram-island	e	0.1		
+rockland-harbor-breakwater-light	rockland-breakwater	e	0.1	est	1888~1902~25~~|~1827~1902~25~39~~Yes
+saddleback-ledge-light	saddleback-ledge	e	0.1		
+saint-croix-river-light	st-croix-river	e	0.0	lit	1857~1976~75~~|~1857~1901~~~1976~No
+seguin-light	seguin-island	p	0.1		
+spring-point-ledge-light	spring-point-ledge	e	0.1		
+squirrel-point-light	squirrel-point	e	0.1		
+tenants-harbor-light	tenants-harbor	e	0.1		
+the-cuckolds-light	cuckolds	e	1.4		
+two-bush-island-light	two-bush-island	e	0.1		
+west-quoddy-head-light	west-quoddy-head	e	0.1		
+whaleback-light	whaleback	e	1.4	ht	1830~1872~49~~|~1830~1872~65~69~~Yes
+whitehead-light	whitehead-island	p	0.1	est	1804~1852~39~~|~1807~1852~41~75~~Yes
+whitlocks-mill-light	whitlocks-mill	e	0.6	est	1892~1909~25~~|~1909~1909~25~32~~Yes
+winter-harbor-light	winter-harbor	e	52.4	geo	1856~~20~1933~|~1856~1856~19~37~1933~No
+wood-island-light	wood-island	e	0.1		
+alpena-light	alpena	e	0.6	est,ht	1875~1914~33~~|~1877~1914~44~~~Yes
+au-sable-light	au-sable-point	p	0.1	ht	1874~1874~89~~|~1874~1874~78~107~~Yes
+beaver-island-harbor-light	beaver-island-harbor-saint-james	e	0.1		
+big-sable-point-light	big-sable-point-grand-point-au-sable	e	0.1	ht	1867~1867~112~~|~1867~1867~100 FT~106 FT above water~~Yes
+bois-blanc-light	bois-blanc-island	p	0.1		
+charity-island-light	charity-island	e	0.6		
+cheboygan-crib-light	cheboygan-crib	e	0.8		
+copper-harbor-light	copper-harbor	e	0.3	est	1848~1866~~~|~1849~1866~35~65~1933~No
+crisp-point-light	crisp-point	e	0.2	disc	~~59~1992~|~1904~1904~58~58~1947~Yes
+detour-reef-light	detour-reef	e	1.4		
+detroit-river-light	detroit-river-bar-point-shoal	e	0.1	ht	~~49~~|~1885~1885~44~55~~Yes
+eagle-harbor-light	eagle-harbor	e	0.3	ht	1851~1871~44~~|~1851~1871~38~58~~Yes
+eagle-river-light	eagle-river	e	0.4	lit,disc	1858~1884~~1908~|~1858~1874~24~61~1909~No
+fort-gratiot-light	fort-gratiot-port-huron	e	0.3		
+forty-mile-point-light	forty-mile-point	e	1.2	est,ht	1896~1897~52~~|~1897~1897~46~66~~Yes
+fourteen-foot-shoal-light	fourteen-foot-shoal	e	0.0	est,lit	1929~1848~56~~|~1930~1930~55~0~~Yes
+frankfort-light	frankfort-north-breakwater	p	0.2		
+grand-island-east-channel-light	grand-island-east-channel	e	0.7	lit,disc	~1868~45~1908~|~1870~1870~~0~1913~No
+grand-island-north-light	grand-island-north	e	0.2		
+grand-traverse-light	grand-traverse	e	0.1		
+granite-island-lighthouse	granite-island	e	0.3	est	1868~1869~~~|~1869~1869~34~93~~No
+grassy-island-light	grassy-island-north-channel-range-front	p	0.1		
+gravelly-shoal-light	gravelly-shoal	e	0.2	ht	1939~1939~66~~|~1939~1939~72~75~~No
+grays-reef-light-station	grays-reef	e	0.0		
+gull-rock-light-station	gull-rock	e	0.3	ht	1867~1867~46~~|~1867~1867~39 feet~50 feet above water~~Yes
+harbor-beach-light	harbor-beach	e	0.1		
+holland-harbor-light	holland-harbor-south-pierhead	e	0.5	est,ht	1872~1936~43~~|~1873~1936~32~52~~Yes
+huron-island-light	huron-island	e	0.3	lit,ht	1868~1877~39~~|~1868~1868~34 FT~197 FT above water~~Yes
+isle-royale-light	isle-royale	e	1.3	ht	1875~1875~62~~|~1875~1875~55~75~~Yes
+keweenaw-waterway-lower-entrance-light	keweenaw-waterway-portage-river-lower-entrance	e	0.1	est,ht	1919~1920~62~~|~1868~1920~31~68~~Yes
+keweenaw-waterway-upper-entrance-light	keweenaw-waterway-portage-river-upper-entrance-north-side	p	0.7		
+lake-st-clair-light	lake-saint-clair	e	0.1	est,ht	1938~1941~39~~|~1941~~48~52~~No
+little-sable-point-light	little-sable-point	e	0.2		
+little-traverse-light	little-traverse-harbor-springs	e	0.0		
+ludington-light	ludington-north-breakwater	p	0.1	est	1871~1924~56~~|~1870~1924~55~57~~Yes
+manistique-east-breakwater-light	manistique-east-breakwater	p	0.1		
+manitou-island-light-station	manitou-island	e	0.3	lit	1850~1862~79~~|~1850~1861~70~81~~Yes
+marquette-harbor-light	marquette-harbor	e	0.4	est,ht	1852~~39~~|~1853~1866~33 FT~77 FT above water~~Yes
+martin-reef-light-station	martin-reef	e	0.0		
+mcgulpin-point-light	mcgulpin-point	e	0.2		
+mendota-light	mendota-bete-grise	e	0.7	est	1869~~36~1956~|~1870~1895~36.66~44~1956~Yes
+menominee-pier-light	menominee-north-pier	p	1.6		
+middle-island-light	middle-island	e	5186.7	geo	1905~1905~72~~|~1905~1905~71~78~~Yes
+minneapolis-shoal-light-station	minneapolis-shoal	e	5.1	est,geo	1934~1935~69~~|~1935~1935~70~82~~Yes
+mission-point-light	mission-point-old	e	0.1		
+muskegon-south-pierhead-light	muskegon-south-pierhead	e	0.5	est,ht	1851~1903~48~~|~1903~1903~30~53~~Yes
+north-manitou-island-light	north-manitou-island	e	0.3	lit	~1899~~~|~1896 fog signal 1898 tower~1898~60 FT~70 FT ABOVE WATER~~No
+north-manitou-shoal-light-station	north-manitou-shoal	e	0.0		
+ontonagon-light	ontonagon	e	0.2	est,lit,ht	1853~1853~33~1964~|~1852~1866~39~47~1964~No
+passage-island-light	passage-island	e	0.6		
+pipe-island-light	pipe-island	e	0.1		
+poe-reef-light	poe-reef	e	0.0	ht	1929~1929~56~~|~1929~1929~60~71~~Yes
+point-betsie-light	point-betsie	e	0.1	lit	1858~1859~36~~|~1858~1858~34~53~~Yes
+point-iroquois-light	point-iroquois	e	0.2	est,lit,ht	1856~1870~66~1971~|~1855~1871~55~72~1971~No
+pointe-aux-barques-light	pointe-aux-barques	e	0.5	est	1848~1857~89~~|~1847~1857~79 Feet~89 Ft above water~~Yes
+port-austin-light	port-austin-reef	p	0.2	ht	1878~1899~59~~|~1878~1899~53~75.5~~Yes
+port-sanilac-light	port-sanilac	e	0.4	ht	1886~1886~59~~|~1886~1886~52~69~1928~Yes
+poverty-island-light-station	poverty-island	e	0.7	est,lit,disc	1875~1875~~1976~|~1874~1874~70~80~C.1990~No
+rock-harbor-light	rock-harbor	e	0.5	lit	1855~1856~~~|~1855~1855~50~700~1879~No
+rock-of-ages-light	rock-ages	e	0.0	lit	1908~1910~~~|~1908~1908~117~130~~Yes
+round-island-light	round-island-st-marys-river	e	0.2		
+round-island-light-mi	round-island	e	0.3	est,lit	1895~1895~56~1947~|~1896~1896~45~53~1947-1996~Yes
+round-island-passage-light	round-island-passage	e	0.0	est	1947~1948~59~~|~1948~1948~60~71~~Yes
+saginaw-river-rear-range-light	saginaw-river-range-rear	p	1.1	est	1839~1876~~1960~|~1841~1876~53~61~1960~No
+sand-hills-light	sand-hills	e	0.4		
+sand-point-light	sand-point-escanaba	e	1.1	lit	1867~1868~43~1939~|~1867~1867~41~44~1939~No
+seul-choix-light	seul-choix-point	p	0.4		
+south-fox-island-light	south-fox-island-old	p	0.5	lit,disc	1867~1934~~1959~|~1867~1867~39~68~1934~No
+south-haven-light	south-haven-south-pierhead	p	0.2		
+south-manitou-island-lighthouse	south-manitou-island	e	0.1	ht	1840~1840~66~1958~|~1840~1871~91 FT~104 FT above water~1958~No
+spectacle-reef-light	spectacle-reef	e	0.6	ht	1874~1874~79~~|~1874~1874~~86~~Yes
+squaw-island-light	squaw-island	e	130.0	geo	1892~~49~1928~|~1892~1892~~0~~No
+st-helena-island-light	saint-helena	p	0.1		
+st-martin-island-light	st-martin-island	e	0.1		
+stannard-rock-light	stannard-rock	e	0.6	est,lit,ht	1883~1883~98~~|~1882~1882~~102~~No
+sturgeon-point-light	sturgeon-point	e	0.4	est,lit	1869~1869~72~~|~1870~1870~65~71~~Yes
+tawas-point-light	tawas-point-ottawa-point	e	0.6	lit,ht	1853~1877~66~~|~1853~1876~61.5 FT~70.5 FT above water~~Yes
+thunder-bay-island-light	thunder-bay-island	e	0.6	est,lit,ht	1831~1857~62~~|~1832~1832~50~56~~Yes
+waugoshance-light	waugoshance	e	1.4	est	1850~1851~62~1912~|~1851~1851~65 FT~74 FT above water~1912~No
+white-river-light	white-river	e	0.1	lit	~1872~38~1960~|~1875~1875~38~57~1960~No
+white-shoal-light	white-shoal-mi	p	0.1		
+whitefish-point-light	whitefish-point	e	0.3		
+windmill-point-light	windmill-point-range-front-new-light	p	0.7	ht	1933~~45~~|~1933~1933~37~~N/A~No
+grand-marais-light	grand-marais-mn	p	0.4	est,lit,ht	1886~1922~33~~|~1885~1885~37.5~38~N/A~No
+minnesota-point-light	minnesota-point-ruins	e		disc	~1858~49~1913~|~1857~1858~~~1878~No
+two-harbors-lighthouse	two-harbors	e	0.5	ht	1892~1892~49~~|~1892~1892~43.5 FT~78 FT ABOVE WATER~~Yes
+biloxi-light	biloxi	e			
+cat-island-light	cat-island-light	e	0.7	disc	1831~1831~~1937~|~1831~1831 (conical), 1871~40~45.5~1938~No
+east-pascagoula-river-light	east-pascagoula-river-light	e	0.0		
+merrill-shell-bank-light	merrill-shell-bank	e	0.9	est,disc	1860~~~1945~|~1847~1847 (lightship) 1883~51~42~1944~No
+pass-christian-light	pass-christian	e	0.7		
+ship-island-light	ship-island	e		lit,ht	~1971~79~1964~|~1853~1853, 1886~50~73~~No
+bodie-island-light	bodie-island	e	0.2		
+cape-fear-light	cape-fear	m			
+cape-hatteras-light	cape-hatteras	e	0.9	est	1802~~~~|~1798~1870~189~191~~Yes
+cape-lookout-lighthouse	cape-lookout	e	0.1	ht	1859~1859~161~~|~1812~1859~150~156~~Yes
+currituck-beach-lighthouse	currituck-beach	e	0.1		
+frying-pan-shoals-light	frying-pan-shoals	e	0.6		
+oak-island-light	oak-island-new	p	0.0	est	1957~1958~154~~|~1958~1958~155~169~~Yes
+ocracoke-light	ocracoke-island	p	0.1	est,lit	1798~1823~~~|~1828~1828~65~75~~Yes
+roanoke-marshes-light	roanoke-marshes	e	0.6		
+roanoke-river-light	roanoke-river	e	14.5	lit,ht,geo	~1867~36~1941~|~1887~1903~40 Feet~40 Feet~1941~No
+wade-point-light	wade-point	e	0.7		
+isles-of-shoals-light	isles-shoals	e	0.1	est,lit	1790~1865~59~~|~1821~1859~58~82~~Yes
+portsmouth-harbor-light	portsmouth-harbor	e	0.1		
+absecon-light	absecon	e	0.9	est,ht	1856~~171~1933~|~1857~1857~159 feet~167 feet above water~1933-1997~Yes
+barnegat-lighthouse	barnegat	e	0.7	lit,ht	1835~1857~171~1944~|~1835~1858~150 feet~163feet above water~1944~No
+brandywine-shoal-light	brandywine-shoal	e	0.0	ht	~1914~46~~|~1823~1914 third tower~65 feet~65 feet above water~~Yes
+cape-may-lighthouse	cape-may-point	p	0.1		
+conover-beacon	conover-beacon	e	0.3		
+cross-ledge-light	cross-ledge	e	5.2	disc,geo	1875~~~1910~|~1875~1875~38 feet~38 feet above water~1907~No
+east-point-light	east-point-maurice-river	e	0.7		
+elbow-of-cross-ledge-light	elbow-cross-ledge	e	0.0	lit	1910~1954~~1953~|~1910~1953~61 feet~~N/A~No
+finns-point-range-light	finns-point-range-rear	p	0.9	ht	1877~~115~1950~|~1877~1877~95 feet~105 above water~1950~No
+great-beds-light	great-beds	e	0.2		
+hereford-inlet-lighthouse	hereford-inlet	e	0.5		
+miah-maull-shoal-light	miah-maull-shoal	e	0.0	ht	1913~~46~~|~1913~1913~59 feet~59 above water~~Yes
+robbins-reef-light	robbins-reef	e	0.1		
+romer-shoal-light	romer-shoal	e	0.0	est	1838~1898~52~~|~1886~1898~45 feet~54 Feet above water~~Yes
+sandy-hook-light	sandy-hook	e	0.0		
+sea-girt-light	sea-girt	e		ht	1896~~43~1977~|~1896~1896~38 feet~52 feet above water~1977-1983~Yes
+ship-john-shoal-light	ship-john-shoal	e	0.0		
+tinicum-island-range-front-light	tinicum-island-range-front	e	0.7	lit	1880~1980~~~|~1880~1880~17 feet~31 feet above water~~No
+barcelona-light	barcelona-portland-harbor	e	0.5		
+blackwell-island-light	blackwell-island	e	3.9	est,lit,ht,geo	1872~1872~49~1940~|~1904~1904~~44 feet above water~~No
+bluff-point-light	bluff-point	e	0.6	lit	1874~2002~~1930~|~1874~1874~36 feet~95 feet above water~~Yes
+braddock-point-light	braddock-point	e	0.2	lit,ht	1896~1996~49~1954~|~1896~1896~86~93~1954~No
+cape-vincent-light	cape-vincent	e	0.7	lit	1901~1912~~1951~|~1901~1901~23 feet~26 feet above water~1951~No
+cedar-island-light	cedar-island	e	0.5		
+charlotte-genesee-lighthouse	charlotte-genesee-port-genesee	e	0.4	lit,ht	1822~2014~39~1881~|~1822~1822~30~83~1881~No
+cold-spring-harbor-light	cold-spring-harbor	e	0.1		
+coney-island-light	coney-island	e	0.0		
+coxsackie-light	coxsackie	e	0.7	disc	1830~1868~~1940~|~1830~1868~32~41~1939~No
+crossover-island-light	crossover-island	e	0.0	lit	1848~1882~~1941~|~1848~1848~26~34~1941~No
+crown-point-light	crown-point	m			
+cumberland-head-light	cumberland-head	e	0.3		
+danskammer-point-light	danskammer-point	e	0.6		
+dunkirk-light	dunkirk-point-gratiot	e	0.0	est,lit,ht	1826~1875~61~~|~1827~1876~53.5~82~~Yes
+eatons-neck-light	eatons-neck	e	0.1	est,ht	1798~1799~72~~|~1799~1799~63 feet~144 feet above water~~Yes
+esopus-meadows-light	esopus-meadows	e	0.7	ht	1839~~56~1965~|~1839~1872~37 feet~52 feet above water~1965~No
+execution-rocks-light	execution-rocks	e	0.0	est,ht	1849~1850~59~~|~1850~1850~47 feet~55 feet above water~~Yes
+fire-island-light	fire-island	e	0.1	est	1826~~167~1974~|~1827~1858~152~167~1974~Yes
+fort-niagara-light	fort-niagara	e	0.2		
+fort-tompkins-light	fort-tompkins	e	0.5		
+fort-wadsworth-light	fort-wadsworth	e	0.3		
+galloo-island-light	galloo-island	e	0.0	lit	1820~1867~~2011~|~1820~1820~54.75~58.25~~No
+horse-island-light	sacketts-harbor	e	0.1	lit,ht	1831~1870~69~1957~|~1831~1831~50 feet~57 feet above water~1957~No
+horton-point-light	horton-point	e	0.5	ht	1857~1857~59~~|~1857~1857~35~103~1933-1990~Yes
+huntington-harbor-light	huntington-harbor	e	0.7	ht	1857~1912~43~~|~1857~1912~34~37~~Yes
+jeffrey-s-hook-light	jeffreys-hook	e	0.4	est,lit	1921~1921~40~1947~|~1889~1918~~~1947~No
+latimer-reef-light	latimer-reef	e	0.1	est,ht	1804~1884~49~~|~1884~1884~44~55~~Yes
+little-gull-island-light	little-gull-island	e	0.1	ht	1806~1869~82~~|~1806~1869~74~91~~Yes
+montauk-point-light	montauk-point	e	0.1	ht	~1797~112~~|~1796~1797~97~168~~Yes
+new-dorp-light	new-dorp-range-rear	p	0.6	ht	1856~1856~79~1964~|~1856~1856~40~190~1964~No
+north-brother-island-light	north-brother-island	e	0.1		
+north-dumpling-light	north-dumpling	e	0.1		
+oak-orchard-light	oak-orchard	e	0.3	lit,ht	1871~2010~34~1905~|~1871~1871~27~29.75~~No
+ogdensburg-harbor-light	ogdensburg-harbor	e	0.1		
+olcott-light	olcott	e	0.6		
+old-field-point-light	old-field-point	e	1.2	est,ht	1823~~36~1933~|~1824~1869~46~76~1933-1991~Yes
+old-orchard-shoal-light	old-orchard-shoal	e	0.1		
+orient-point-light	orient-point	e	0.0	ht	1899~1899~52~~|~1899~1899~45~64~~Yes
+oswego-harbor-west-pierhead-light	oswego-harbor-west-pierhead	e	44.8	est,ht,geo	1880~1934~39~~|~1934~1934~57~57~~Yes
+plum-gut-lighthouse	plum-island-ny	e	0.0	lit	~1870~~~|~1827~1869~46~74.75~1978~No
+point-aux-roches-light	point-aux-roches	e	0.8		
+princes-bay-light	princes-bay	e	0.5	est,lit	1864~2006~~1922~|~1828~1828~38~103.5~1922~No
+race-rock-light	race-rock	e	0.1	lit,ht	1878~1879~46~~|~1878~1878~40~67~~Yes
+rock-island-light	rock-island	e	0.0	ht,disc	1848~~30~1956~|~1848~1848~45~50~1930S~No
+rondout-light	rondout-creek	p	0.1	ht	1838~1915~49~~|~1838~1915~32~40.5~~Yes
+sands-point-light	sands-point	e	0.8	est	1806~1809~~1922~|~1809~1868~46~64.5~1922~No
+selkirk-light	selkirk	e	0.4	disc	1838~~~1858~|~1838~1838~46~49~1859~Yes
+shinnecock-light	shinnecock	e	29.2	geo	~1858~~1931~|~1858~1858~150~160~1931~No
+sodus-point-light	sodus-point-old	e	0.0	est,ht	1825~1871~46~1901~|~1837~1871~70~70~1901~No
+split-rock-point-light	split-rock-point	e	0.2	est	1835~~39~1928~|~1838~1867~39~100~1928~No
+staten-island-light	staten-island-range-rear	e	0.5		
+stepping-stones-light	stepping-stones	e	0.1		
+stony-point-light	stony-point-henderson	e	0.1	ht	~1869~72~1945~|~1838~1869~53.25~58~1945~No
+stony-point-light-ny	stony-point	e	0.4	ht	1826~~30~1925~|~1826~1826~24~178~1925-1995~Yes
+stuyvesant-light	stuyvesant	e	0.6		
+sunken-rock-light	sunken-rock	e	0.0	est,lit	1847~1884~30~~|~1848~1848~24.25~27.75~~Yes
+tarrytown-light	tarrytown	e	0.2	ht	1883~~59~1961~|~1883~1883~44~54.5~1961~No
+thirty-mile-point-light	thirty-mile-point	e	0.0	lit	1876~1998~~1959~|~1876~1876~53.5~71.5~1959-1998~Yes
+throgs-neck-light	throgs-neck	e	0.1	lit,ht	1827~1934~56~~|~1827~1906 Skeleton Tower~35~69~1934~No
+tibbetts-point-light	tibbetts-point	e	0.1	ht	~1854~59~~|~1854~1854~52.5~68.75~~Yes
+titanic-memorial	titanic-memorial	e			
+west-bank-light	west-bank-range-front	e	1.0		
+west-point-light	west-point-0	e	0.1		
+whitestone-point-light	whitestone-point	e	0.2		
+ashtabula-harbor-light	ashtabula-harbor-west-breakwater	p	0.1	lit	~1905~39~~|~1904~1916~40~51~~Yes
+cedar-point-light-oh	cedar-point-range-rear	p	0.1	est	1862~~~1904~|~1839~1839~40~48.5~~No
+cleveland-west-pierhead-light	cleveland-harbor-main-entrance	e	0.6	est	1884~1911~~~|~1911~1911~63~67~~Yes
+conneaut-harbor-light	conneaut-harbor-west-breakwater	p	0.7	est,ht	1905~~39~~|~1906~1906 / 1920 / 1936~60~80~~Yes
+fairport-harbor-light	fairport-harbor	e	0.0		
+fairport-harbor-west-breakwater-light	fairport-harbor-west-breakwater	e	0.1		
+huron-harbor-light	huron-harbor-oh	p	0.5	est,ht	1939~1936~72~~|~1835~1936~30.25 feet~40.25 Ft Above Water~~Yes
+lorain-west-breakwater-light	lorain-west-breakwater	e	0.1	est,lit,disc	1917~2001~51~1965~|~1919~1919~51~60~1966~No
+marblehead-light-oh	marblehead-sandusky-bay-oh	p	0.0	est,lit	1822~1822~66~~|~1821~1821~60~67.5~~Yes
+port-clinton-light	port-clinton-old-oh	p	1.1	disc	1833~~~1952~|~1833~1833~~~1870~No
+south-bass-island-light	south-bass-island	e	0.0	est,ht	1895~~69~1962~|~1897~1897~40~60.5~1962~No
+toledo-harbor-light	toledo-harbor	e	9.4	est,geo	1901~1904~69~~|~1904~1904~69~72~~Yes
+turtle-island-light	turtle-island-ruins	e	0.0	lit	1831~1866~~1904~|~1831~1831~44.75~50~1904~No
+west-sister-island-light	west-sister-island	e	0.0		
+cape-arago-lighthouse	cape-arago-cape-gregory	e	0.2		
+cape-blanco-light	cape-blanco	e	0.4	ht	1870~1870~59~~|~1870~1870~50~252~~Yes
+cape-meares-lighthouse	cape-meares	e	0.4	ht	~1890~38~~|~1890~1890~23~220~1963~No
+coquille-river-light	coquille-river-bandon	e	0.2	est	1895~1896~~1939~|~1896~1896~40~47~1939~No
+desdemona-sands-light	desdemona-sands-light	e	0.3	est,lit,disc	1901~1965~~1965~|~1902~1902~~46.25~1964~No
+point-adams-light	point-adams	e			
+tillamook-rock-light	tillamook-rock	e	0.1	ht	~1881~62~1957~|~1881~1881~48~132~1957~No
+umpqua-river-light	umpqua-river	e	0.8	ht	~1894~66~~|~1856~1894~50~164~~Yes
+warrior-rock-light	warrior-rock	e		est	1877~1931~26~~|~1888~1931~~~~Yes
+willamette-river-light	willamette-river	e	0.3	ht	~1895~23~1935~|~1895~1895~~31~~No
+yaquina-bay-light	yaquina-bay	e		lit	1871~1996~52~1874~|~1871~1871~51~161~1874-1996~Yes
+yaquina-head-light	yaquina-head	e	0.1	ht	~1873~92~~|~1873~1873~81~161~~Yes
+erie-land-light	erie-land	e	0.6		
+presque-isle-light	presque-isle-pa	p	0.9	est,ht	1872~1873~69~~|~1873~1873~64.33~73.33~~Yes
+arecibo-light	arecibo	e	0.2	ht	1898~1898~46~~|~1898~1898~40~120~~Yes
+cape-san-juan-light	cape-san-juan	e	0.3	lit,ht	~1882~46~~|~1885~1885~39~260~~Yes
+cardona-island-light	cardona-island	e	0.2	ht	1889~~36~~|~1889~1889~31~46~~Yes
+culebrita-lighthouse	culebrita-island	p	0.9		
+mona-island-light	mona-island	e	1.1	lit,ht	1900~1976~39~1976~|~1900~1900~52~231~1976~No
+puerto-ferro-light	puerto-ferro	e	0.5	lit	~1896~~1926~|~1899~1899~38~68~1926~No
+punta-borinquen-light	punta-borinquen	e	0.5	ht	1889~1889~59~1918~|~1889~1920~40~65~~Yes
+beavertail-lighthouse	beavertail	e	0.1		
+block-island-southeast-light	block-island-southeast	p	0.0	lit,ht	1875~1994~52~1990~|~1875~1875~48 Feet~201 feet above water~1990-1994~Yes
+brenton-reef-light	brenton-reef	e	0.5		
+bristol-ferry-light	bristol-ferry	e	0.5		
+castle-hill-light	castle-hill	e	0.0		
+conanicut-island-light	conanicut-island	e	0.3		
+conimicut-light	conimicut-shoal	p	0.1		
+dutch-island-light	dutch-island	e	0.6	ht	1826~~43~1979~|~1826~1857~35 feet~54 feet above water~1979~No
+fuller-rock-light	fuller-rock	e	0.6	lit	1872~1997~~1923~|~1872~1872~14 feet~26 feet above water~~No
+gould-island-light	gould-island	e	0.4		
+gull-rocks-light	gull-rocks	e	0.1	disc	~1887~~1969~|~1887~1887~33 feet~42 feet above water~1928~No
+hog-island-shoal-light	hog-island-shoal	e	0.1	est,ht	1886~1901~59~~|~1901~1901~54 feet~54 feet above water~~Yes
+ida-lewis-light	ida-lewis-rock-formerly-lime-rock	p	0.6	lit	1854~1927~~~|~1854~1854~13 feet~28 feet above water~1927-19??~No
+musselbed-shoals-light	mussel-bed-shoals	e	0.3	lit,disc	1873~1939~20~1938~|~1873~1873~19 feet~33 feet above water~1939~No
+nayatt-point-light	nayatt-point	e	0.6		
+newport-harbor-light	newport-harbor-goat-island	e	0.5	lit,ht	1823~1842~36~~|~1823~1823~29 feet~31 feet above water~~Yes
+plum-beach-light	plum-beach	e	0.6	lit,disc	1897~2003~52~1999~|~1897~1897~54 feet~54 feet above water~1941~No
+point-judith-light	point-judith	e	0.1	ht	1810~1857~52~~|~1810~1857~46 feet~65 feet above water~~Yes
+pomham-rocks-light	pomham-rocks	e	0.1	lit	1871~2006~39~1974~|~1871~1871~37 feet~67 feet above water~~Yes
+poplar-point-light	poplar-point	e	0.3	est	1765~1831~~1882~|~1831~1831~33 feet~51 feet above water~1882~No
+prudence-island-light	prudence-island-sandy-point	e	0.1	lit	1852~1823~28~~|~1852~1824~25 feet~30 feet above water~~Yes
+sabin-point-light	sabin-point	e	0.6	disc	1872~~~1968~|~1872~1872~36 feet~51 feet above water~1969~No
+sakonnet-light	sakonnet	e	0.2	lit	1884~1997~66~1955~|~1884~1884~43 feet~69 feet above water~1955-1997~Yes
+sassafras-point-light	sassafras-point	e	1.1		
+warwick-light	warwick-neck	p	0.9		
+watch-hill-light	watch-hill	e	0.1	est	1808~1857~~~|~1807~1857~40 feet~62 feet above water~~Yes
+whale-rock-light	whale-rock	e	0.4		
+wickford-harbor-light	wickford-harbor	e	0.3	lit,ht	1882~1930~15~1930~|~1882~1882~42 feet~50 feet above water~1930~No
+bloody-point-range-lights	bloody-point-range-front	p	0.0		
+bulls-bay-light	bulls-bay	e			
+cape-romain-lighthouse	cape-romain	e	0.3	est	1857~1858~151~1947~|~1827~1827 & 1858~150~154 ft.~1947~No
+castle-pinckney-light	castle-pinckney	e	0.5		
+combahee-bank-light	combahee-bank-0	e	0.0		
+fort-ripley-shoal-light	fort-ripley-shoal	e			
+georgetown-light	georgetown	e	0.3	ht	1801~~89~~|~1801~1812~82 Feet~85 Feet~~Yes
+hilton-head-range-rear-light	hilton-head-range-rear-leamington	e	0.0	est	1879~1880~89~1932~|~1877~1880~89~92~1932~No
+hunting-island-light	hunting-island	e	0.4		
+morris-island-light	morris-island-old-charleston	e	8.0	est,ht,geo	1767~1876~161~1962~|~1768~1876~150~155~1962~No
+parris-island-range-lights	parris-island-range-rear	p	0.0		
+sullivan-s-island-range-lights	sullivans-island-range-front	p	0.0		
+fort-point-light-tx	fort-point-tx	p	0.3	est	1881~1882~~1909~|~1882~1882~~47.5~1909~No
+halfmoon-reef-lighthouse	halfmoon-reef	e	0.3		
+matagorda-island-lighthouse	matagorda-island	e	0.2	ht	1852~~79~1995~|~1852~1852~84 feet~85.25~1995~Yes
+point-isabel-lighthouse	port-isabel	e	0.6	est	1852~~56~~|~1853~1853~57~82~1905~No
+sabine-bank-light	sabine-bank	e	35.5	est,disc,geo	1904~1906~~2001~|~1906~1906~72~72~2002~No
+assateague-light	assateague	e	0.6		
+back-river-light	back-river	e	0.2	disc	~1829~~1956~|~1829~1829~30 Feet~35 Feet~1936~No
+bells-rock-light	bells-rock	e	0.7	lit	1881~1928~~1928~|~1881~1881~~~1928~No
+bowlers-rock-light	bowlers-rock	e	0.8	lit	1868~1921~~1920~|~1868~1868~35 Feet~35 Feet~1920~No
+cape-charles-light	cape-charles	e	0.1	est	1828~1895~180~~|~1827~1895~180~191~~Yes
+cape-henry-light	cape-henry-new	p	0.5		
+cherrystone-bar-light	cherrystone-bar	e	0.2	disc	~1858~~1919~|~1858~1859~36 Feet~36 Feet~1964~No
+chesapeake-light	chesapeake	e	111.2	ht,geo	~1965~121~2016~|~1930~1965~117~400~~Yes
+craney-island-light	craney-island	e	0.4		
+deepwater-shoals-light	deepwater-shoals	e	0.6		
+great-wicomico-river-light	great-wicomico-river	e			
+hog-island-light	hog-island	e	1.2	lit	~1853~~~|~1852~1896~45 Feet~60 Feet~1948~No
+jones-point-light	jones-point	e			
+jordan-point-light	jordan-point	e	0.6	lit,ht	1855~1941~59~1927~|~1855~1875~33 Feet~33 Feet~1927~No
+lambert-point-light	lambert-point	e	36026.8	disc,geo	~1872~~1911~|~1872~1872~38 Feet~~1892~No
+nansemond-river-light	nansemond-river	e	0.6		
+new-point-comfort-light	new-point-comfort	e	0.3		
+newport-news-middle-ground-light	newport-news-middle-ground	e	0.0	ht	1891~1891~69~~|~1891~1891~52~52~~Yes
+old-plantation-flats-light	old-plantation-flats-light	e	0.6	est	1962~1886~35~1962~|~1886~1886~~~1962~No
+old-point-comfort-light	old-point-comfort	e	0.3	est,lit,ht	1803~1804~57~~|~1802~1802~40~48 above water~~Yes
+pages-rock-light	pages-rock	e	0.5		
+point-of-shoals-light	point-shoals	e	0.1	est,lit	1855~1871~~1933~|~1854~1854~40 Feet~40 Feet~~No
+pungoteague-creek-light	pungoteague-creek	e			
+smith-point-light	smith-point	e	0.1	est	1897~~52~~|~1898~1898~52~~~Yes
+stingray-point-light	stingray-point	e	0.5	lit	1858~1965~~1965~|~1858~1858~41 Feet~41 Feet~1965~No
+tangier-sound-light	tangier-sound	e	0.3		
+thimble-shoal-light	thimble-shoal	e	0.7		
+tue-marshes-light	tue-marshes	e	0.0	lit	1875~1960~~~|~1875~1875~48 Feet~48 Feet~1960~No
+watts-island-light	watts-island-light	e	0.8		
+white-shoal-light-va	white-shoal-va	p	0.4	disc	~1855~~1935~|~1854~1855 (WROUGHT IRON SCREWPILE) 1871~40 Feet~40 Feet~1936~No
+windmill-point-light-va	windmill-point-va	p	0.6		
+wolf-trap-light	wolf-trap	e	0.0		
+york-spit-light	york-spit	e	0.5	disc	~~~1960~|~1870~1855 (light vessel) 1870~43 Feet~43 Feet~1965~No
+buck-island-lighthouse	buck-island	e		est,ht	1990~~39~~|~1913~1913~25~138~~No
+buck-island-lighthouse-vi	buck-island	e			
+hams-bluff-light	hams-bluff	e	1.1	lit	1915~2010~~2010~|~1915~1915~30~394~~No
+colchester-reef-light	colchester-reef	e	96.1	geo	1871~~~1933~|~1871~1871~~35~1933~No
+isle-la-motte-light	isle-la-motte	e	0.2	est	1856~~~~|~1829~1881~25~46~1933-2002~Yes
+juniper-island-light	juniper-island	e	0.0		
+windmill-point-light-vt	windmill-point-vt	p	0.2	lit	1830~2002~~1931~|~1830~1858~40~52~1931-2002~Yes
+admiralty-head-light	admiralty-head	e	0.1		
+alki-point-light	alki-point	e	0.5		
+browns-point-light	browns-point	e	0.1		
+burrows-island-light	burrows-island	e	0.7	ht	1906~1906~33~~|~1906~1906~27~57~~Yes
+bush-point-light	bush-point	e	2.0		
+cape-disappointment-light	cape-disappointment-cape-hancock	e	0.1	ht	1856~1856~52~~|~1856~1856~40~233~~Yes
+cape-flattery-light	cape-flattery	e	0.1	est	1854~1857~~2008~|~1857~1857~64~155~~Yes
+cattle-point-light	cattle-point	e			
+destruction-island-light	destruction-island	e	1.2	ht	1891~1891~95~2008~|~1891~1891~80~147~~Yes
+dofflemyer-point-light	dofflemyer-point	e	0.2		
+ediz-hook-light	ediz-hook	e	3.6	geo	1865~1865~~1946~|~1865~1865~35~41.75~~No
+grays-harbor-light	grays-harbor	e	0.3	ht	~1898~108~~|~1898~1898~92.66~122~~Yes
+lime-kiln-light	lime-kiln	e	0.1		
+marrowstone-point-light	marrowstone-point-indian-island	e	0.2	lit	1888~1912~~~|~1888~1914~28~28~~No
+mukilteo-light	mukilteo	e	1.9	est	1905~1906~30~~|~1906~1906~30~33~~Yes
+new-dungeness-light	new-dungeness	e	0.3	ht	1857~1857~62~~|~1857~1857~89~90.75~~Yes
+north-head-light	north-head	e	0.2	est,ht	1897~1898~62~~|~1898~1898~50~192.5~~Yes
+patos-island-lighthouse	patos-island	e	0.1	ht	~1908~26~~|~1893~1908~35~52~~Yes
+point-no-point-light-wa	point-no-point-wa	p	0.1	lit,ht	1879~1880~30~~|~1879~1879~20~23~~Yes
+point-roberts-light	point-roberts	e			
+point-robinson-light	point-robinson	e	0.2	est,ht	1887~1915~36~~|~1885~1915~40~40~~Yes
+point-wilson-light	point-wilson	e	0.1		
+semiahmoo-harbor-light	semiahmoo-harbor	e	0.1		
+skunk-bay-lighthouse	skunk-bay	e	2.0	geo	1965~~30~~|~~~~~~Yes
+slip-point-light	slip-point	e	73.7	disc,geo	~1905~~1951~|~1905~1916~~~1950's~No
+smith-island-light	smith-island-ruins	e	0.1	lit,ht	1858~1957~49~1957~|~1858~1858~35~87~1957~No
+turn-point-light	turn-point	e	0.1		
+west-point-light-wa	west-point	e	0.1		
+willapa-bay-light	willapa-bay	e	0.9	disc	~1858~~1938~|~1858~1858~35~80.5~1940~No
+algoma-pierhead-light	algoma-pierhead	e	0.1	est	1908~1932~41~~|~1893~1932~42~48~~Yes
+baileys-harbor-light	baileys-harbor	e	1.2	est,disc	1852~~~1869~|~1853~1853~~~1870~No
+baileys-harbor-range-front-light	baileys-harbor-range-front	e		est	1869~~21~1969~|~1870~~~~~No
+baileys-harbor-range-rear-light	baileys-harbor-range-rear	e	0.3	est,lit,ht,disc	1870~2015~30~1969~|~1853~1869~21~22~1960S~No
+cana-island-light	cana-island	e	0.0		
+chambers-island-light	chambers-island	e	0.1	lit	1868~1961~66~1961~|~1868~1868~67~68~1961~No
+chequamegon-point-light	chequamegon-point	e	0.4	lit	1897~1987~36~~|~1897~1896~35 FT~42 FT ABOVE WATER~1986~No
+devils-island-light	devils-island	e	0.6	lit,ht	~1901~72~~|~1891~1898~60 FT~87 FT ABOVE WATER~~Yes
+eagle-bluff-light	eagle-bluff	e	0.0		
+green-bay-harbor-entrance-light	green-bay-harbor-entrance	e			
+kenosha-light	kenosha-southport	e	0.1	ht	1866~1866~49~1906~|~1848~1866~55 FT~76 FT above water~1906-1996~Yes
+la-pointe-light	la-pointe-long-island	e	0.2	est,lit,ht	1896~1896~66~~|~1858~1897~60.75~70~~Yes
+long-tail-point-light	tail-point-light-ruins	e	0.0	disc	~1848~~1973~|~1848~1848~~~1859~No
+michigan-island-light	michigan-island-old	p	0.3	lit,ht	1857~1869~118~~|~1857~1857~64 FT~129 FT above water~~No
+outer-island-light	outer-island	e	0.0	ht	~1874~89~~|~1874~1874~78~130~~Yes
+peshtigo-reef-light	peshtigo-reef-0	e			
+pilot-island-light	pilot-island	e	0.1		
+plum-island-range-rear-light	plum-island-range-rear	e	1.1	est	1896~1897~66~~|~1897~1897~65~80~~Yes
+port-washington-breakwater-light	port-washington-breakwater	e		est	1889~1935~59~~|~1935~~~~~No
+port-washington-light	port-washington-old	e	0.1	est,lit,ht	1849~1859~36~1903~|~1850~1860~40 FT~113 FT above water~1903~No
+pottawatomie-light	pottawatomie-rock-island	e	1.5	est	1836~1858~39~~|~1837~1858~41~137~1980'S~No
+racine-harbor-lighthouse-and-life-saving-station	racine-root-river	p	0.1	disc	~~~1903~|~1839~1839~36~48~1865~No
+racine-north-breakwater-light	racine-north-breakwater	e		lit	~1831~~1987~|~1872~1872~40~46~1987~No
+racine-reef-light	racine-reef	e	0.0	lit	1899~2008~~1961~|~1899~1906~72 Feet~~1961~No
+raspberry-island-light	raspberry-island	e	0.3		
+rawley-point-light	rawley-point	e	0.1		
+sand-island-light-wi	sand-island-wi	p	0.4	ht	~~43~~|~1881~1881~37 FT~56 FT ABOVE WATER~1933~No
+sherwood-point-light	sherwood-point	e	0.0		
+two-rivers-light	two-rivers-pierhead	p	0.5		
+wind-point-light	wind-point	e	0.0		
